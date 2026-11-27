@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://miladelren.com/</loc></url>
   <url><loc>https://miladelren.com/about/</loc></url>
   <url><loc>https://miladelren.com/releases/</loc></url>
-  <url><loc>https://miladelren.com/releases/while-youre-here/</loc></url>
+  <url><loc>https://miladelren.com/releases/while-youre-here/</loc><video:video><video:thumbnail_loc>https://miladelren.com/assets/images/while-youre-here-video.jpg</video:thumbnail_loc><video:title>Mila Delren - While You're Here (Official Animated Music Video)</video:title><video:description>The official animated music video for Mila Delren’s While You're Here brings its intimate story to life through cinematic black-and-white pencil sketches.</video:description><video:player_loc>https://www.youtube-nocookie.com/embed/yHrq0B-Whxs</video:player_loc><video:publication_date>2026-11-27T00:07:13-08:00</video:publication_date></video:video></url>
 </urlset>
