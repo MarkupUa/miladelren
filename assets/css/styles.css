@@ -75,3 +75,8 @@
 .streaming-link{border:1px solid #a58a7d88;transition:color .3s,border-color .3s,background .3s}
 .streaming-link:hover{border-color:var(--gold);background:#b9936112;color:var(--cream)}
 @media(max-width:375px){.streaming-links{grid-template-columns:minmax(0,1fr)}}
+
+/* Seven social icons stay in one row within the mobile page gutters. */
+.footer .social-links{max-width:100%}
+.footer .social-links .social{flex:0 1 44px;min-width:0}
+.footer-top>div{min-width:0}
