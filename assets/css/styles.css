@@ -68,3 +68,10 @@
 .releases-closing h2{font-size:clamp(40px,5.5vw,75px)}
 .releases-closing .more-stories-tagline{font:italic clamp(21px,2.3vw,28px)/1.5 var(--serif);max-width:720px}
 @media(max-width:600px){.releases-discover{padding-top:45px}.release-catalog-entry .cover-wrap{margin-right:15px}.release-catalog-entry h3{font-size:45px}}
+
+/* Released track: all destinations remain visible without JavaScript. */
+.streaming-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.streaming-links a{min-height:50px;padding:12px 16px;text-align:center;font-size:14px;display:flex;align-items:center;justify-content:center}
+.streaming-link{border:1px solid #a58a7d88;transition:color .3s,border-color .3s,background .3s}
+.streaming-link:hover{border-color:var(--gold);background:#b9936112;color:var(--cream)}
+@media(max-width:375px){.streaming-links{grid-template-columns:minmax(0,1fr)}}
