@@ -88,3 +88,8 @@
 .video-frame iframe{display:block;width:100%;height:100%;border:0}
 .release-video>.text-link{margin-top:20px}
 @media(max-width:600px){.release-video{padding-block:40px 45px}}
+
+.release-catalog-entry + .release-catalog-entry{margin-top:85px;padding-top:85px;border-top:1px solid #b9936144}
+.detail-notes dl dt{color:var(--cream);margin-top:16px}
+.detail-notes dl dd{margin-left:0;margin-bottom:12px}
+@media(max-width:600px){.release-catalog-entry + .release-catalog-entry{margin-top:55px;padding-top:55px}}
